@@ -6,7 +6,7 @@
 
 ExplainMe est une appli Android. Vous sélectionnez un mot dans n'importe quelle appli, puis vous choisissez **ExplainMe** dans le menu du texte. Une explication simple s'affiche dans un panneau. L'IA tourne **sur le téléphone** : rien ne part sur internet. Les mots expliqués sont gardés pour être révisés plus tard sous forme de quiz.
 
-<!-- Capture d'écran à ajouter : store/capture-1.png -->
+<img src="store/capture-accueil.jpg" width="300" alt="Écran d'accueil d'ExplainMe">
 
 ## Fonctionnalités
 
