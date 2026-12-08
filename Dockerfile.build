@@ -1,0 +1,19 @@
+# Image de compilation : JDK + Android SDK 35 déjà installés ; on ajoute la plateforme 36
+# (le Play Store exige targetSdk 36) et Gradle.
+FROM ghcr.io/cirruslabs/android-sdk:35
+
+# AGP 8.13 exige Gradle ≥ 8.13.
+ARG GRADLE_VERSION=8.14.3
+RUN apt-get update \
+ && apt-get install -y --no-install-recommends curl unzip \
+ && rm -rf /var/lib/apt/lists/* \
+ && curl -fsSL "https://services.gradle.org/distributions/gradle-${GRADLE_VERSION}-bin.zip" -o /tmp/gradle.zip \
+ && unzip -q /tmp/gradle.zip -d /opt \
+ && rm /tmp/gradle.zip \
+ && ln -s "/opt/gradle-${GRADLE_VERSION}/bin/gradle" /usr/local/bin/gradle
+
+RUN yes | sdkmanager --licenses >/dev/null 2>&1; sdkmanager "platforms;android-36" "build-tools;36.0.0"
+
+ENV GRADLE_USER_HOME=/gradle-cache
+WORKDIR /project
+CMD ["gradle", "--no-daemon", "assembleDebug"]

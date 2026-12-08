@@ -1,0 +1,25 @@
+# Android / Gradle
+.gradle/
+build/
+local.properties
+*.iml
+.idea/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Sorties
+out/
+*.apk
+*.aab
+*.apks
+
+# Clés de signature : jamais dans le dépôt
+keystore/
+
+# Firebase / AdMob éventuels
+google-services.json
+keystore.properties
+
+# Kotlin
+.kotlin/

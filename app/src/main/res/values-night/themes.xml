@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- En mode sombre, les icônes de la barre d'état doivent être claires. -->
+<resources>
+    <style name="Theme.ExplainMe" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/bleu</item>
+        <item name="colorOnPrimary">@color/marine</item>
+        <item name="colorSecondary">@color/bleu_clair</item>
+        <item name="colorOnSecondary">@color/marine</item>
+        <item name="colorTertiary">@color/jaune</item>
+        <item name="colorOnTertiary">@color/marine</item>
+        <item name="android:colorBackground">@color/fond</item>
+        <item name="colorSurface">@color/fond_carte</item>
+        <item name="colorOnSurface">@color/texte</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>

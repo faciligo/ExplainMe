@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Accueil -->
+    <string name="accueil_invite">Écris une phrase</string>
+    <string name="accueil_bouton">Explique-moi</string>
+    <string name="accueil_choisir_mot">Appuie sur le mot que tu veux comprendre</string>
+    <string name="accueil_recents">Mes mots</string>
+    <string name="accueil_reviser">Réviser mes mots</string>
+    <string name="accueil_reviser_bloque">Apprends au moins %1$d mots pour commencer à réviser (%2$d sur %1$d).</string>
+    <string name="accueil_astuce">Astuce : donne toute la phrase, pas seulement le mot tout seul. Un mot peut avoir plusieurs sens, et c\'est la phrase qui montre lequel tu cherches.\n\nDans ton navigateur, sélectionne la phrase, puis choisis « ExplainMe ».</string>
+    <string name="accueil_reglages">Réglages</string>
+
+    <!-- Feuille d'explication -->
+    <string name="je_cherche">Je réfléchis…</string>
+    <string name="modele_chargement">Je charge le modèle en mémoire… cela peut prendre quelques secondes.</string>
+    <string name="sens_trouve">Ici, ça veut dire : %1$s…</string>
+    <string name="nature_trouvee">%1$s…</string>
+
+    <string name="exemple_titre">Exemple</string>
+    <string name="bouton_lire">Écouter</string>
+    <string name="bouton_fermer">Fermer</string>
+    <string name="bouton_reessayer">Réessayer</string>
+    <string name="astuce_autre_mot">Ce n\'est pas le bon mot ? Appuie ici pour l\'écrire.</string>
+    <string name="autre_mot_titre">Quel mot veux-tu comprendre ?</string>
+    <string name="autre_mot_chercher">Explique-moi</string>
+    <string name="annuler">Annuler</string>
+
+    <!-- Erreurs -->
+    <string name="erreur_mot_vide">Écris d\'abord un mot.</string>
+    <string name="erreur_modele_absent">Le modèle d\'explication n\'est pas encore installé.</string>
+    <string name="erreur_modele">Ça n\'a pas marché. Réessaie.</string>
+    <string name="erreur_lecture">La lecture n\'a pas marché.</string>
+
+    <!-- Téléchargement du modèle -->
+    <string name="modele_titre">Télécharger le modèle d\'explication</string>
+    <string name="modele_message">ExplainMe fonctionne sans internet : le modèle tourne sur ton téléphone. Téléchargement unique d\'environ %1$s — Wi‑Fi conseillé.</string>
+    <string name="modele_telecharger">Télécharger</string>
+    <string name="modele_importer">Importer un fichier de modèle (développeur)</string>
+    <string name="modele_progression">Téléchargement… %1$d %%</string>
+    <string name="modele_preparation">Préparation du modèle…</string>
+    <string name="modele_pret">Modèle prêt</string>
+    <string name="modele_echec">Le téléchargement a échoué (%1$s)</string>
+    <string name="modele_supprimer">Supprimer le modèle</string>
+    <string name="modele_supprime">Modèle supprimé</string>
+    <string name="modele_mobile_titre">Tu n\'es pas en Wi‑Fi</string>
+    <string name="modele_mobile_message">Le téléchargement fait environ %1$s. Sur les données mobiles, cela peut consommer une grande partie de ton forfait.</string>
+    <string name="modele_mobile_wifi">Attendre le Wi‑Fi</string>
+    <string name="modele_mobile_quand_meme">Télécharger quand même</string>
+    <string name="modele_attente_wifi">En attente du Wi‑Fi… Le téléchargement démarre tout seul dès que tu es connecté.</string>
+    <string name="modele_choisir_titre">Choisir un modèle d\'explication</string>
+    <string name="modele_intro">ExplainMe fonctionne sans internet : le modèle tourne sur ton téléphone. Téléchargement unique — Wi‑Fi conseillé. Ton téléphone a environ %1$d Go de RAM ; ★ indique le choix le plus adapté.</string>
+    <string name="modele_desc_gemma4">Recommandé. Plus de 140 langues, fonctionne sur la plupart des téléphones récents.</string>
+    <string name="modele_progression_detail">Téléchargement… %1$d %% (%2$s sur %3$s)</string>
+    <string name="modele_arriere_plan">Continuer en arrière-plan</string>
+    <string name="modele_en_cours">Téléchargement en cours</string>
+    <string name="modele_actuel">Installé : %1$s</string>
+
+    <!-- Révision -->
+    <string name="quiz_titre">Révision</string>
+    <string name="quiz_question">Que veut dire « %1$s » ?</string>
+    <string name="quiz_bravo">Bravo !</string>
+    <string name="quiz_rate">Pas tout à fait — la bonne réponse est en couleur.</string>
+    <string name="quiz_suivant">Suivant</string>
+    <string name="quiz_terminer">Terminer</string>
+    <string name="quiz_serie">Série : %1$d</string>
+    <string name="quiz_pas_assez">Apprends au moins 3 mots dans cette langue pour commencer à réviser.</string>
+    <string name="quiz_deja_a_jour">Tu es à jour, aucun mot n\'est encore à revoir. On en révise quelques-uns quand même !</string>
+
+    <!-- Écran de fin -->
+    <string name="fin_parfait">Sans faute !</string>
+    <string name="fin_tres_bien">Très bien !</string>
+    <string name="fin_bien">Bien joué !</string>
+    <string name="fin_encore">Continue, tu progresses !</string>
+    <string name="fin_score">%1$d bonnes réponses sur %2$d</string>
+    <string name="fin_serie">Série en cours : %1$d</string>
+    <string name="fin_record">Ton record : %1$d</string>
+    <string name="fin_record_battu">Nouveau record !</string>
+    <string name="quiz_rejouer">Recommencer</string>
+
+    <!-- Réglages -->
+    <string name="reglages_titre">Réglages</string>
+    <string name="reglages_langue">Langue des explications</string>
+    <string name="reglages_langue_systeme">Langue du téléphone (%1$s)</string>
+    <string name="reglages_langue_interface">Langue de l\'appli</string>
+    <string name="reglages_langue_interface_aide">Menus et boutons. Seules les langues dans lesquelles l\'appli est traduite.</string>
+    <string name="reglages_profil">Exemples pour</string>
+    <string name="reglages_profil_adulte">un adulte</string>
+    <string name="reglages_profil_enfant">un enfant</string>
+    <string name="reglages_lecture_auto">Lire les explications à voix haute automatiquement</string>
+    <string name="reglages_enregistrer">Enregistrer</string>
+    <string name="reglages_enregistre">Réglages enregistrés</string>
+    <string name="reglages_vider">Effacer mes mots</string>
+    <string name="reglages_vide">Mots effacés</string>
+
+    <string name="reglages_modele">Modèle d\'explication</string>
+    <string name="reglages_apropos">À propos</string>
+    <string name="reglages_licence_gemma">Les explications sont produites sur ton téléphone par Gemma, fourni selon les conditions d\'utilisation Gemma (ai.google.dev/gemma/terms). Rien de ce que tu écris n\'est envoyé à un serveur.</string>
+    <string name="version">version %1$s (%2$d)</string>
+
+    <!-- Debug -->
+    <string name="plantage_titre">Dernier plantage</string>
+    <string name="plantage_copier">Copier</string>
+    <string name="plantage_effacer">Effacer</string>
+    <string name="plantage_copie">Copié</string>
+    <string name="journal">Journal</string>
+
+    <!-- Exemples de réponse en français, injectés dans le prompt quand la langue des
+         explications est le français (voir prompt_exemple_* en anglais). -->
+    <string name="prompt_exemple_enfant" translatable="false">\n\nVoici exactement à quoi ressemble une bonne réponse :\nMEANING: Un port, c\'est un endroit au bord de la mer où les bateaux s\'arrêtent. L\'eau y est calme, alors les bateaux sont tranquilles.\nEXAMPLE: À la plage, j\'ai vu un gros bateau rouge entrer dans le port.</string>
+    <string name="prompt_exemple_adulte" translatable="false">\n\nVoici exactement à quoi ressemble une bonne réponse :\nMEANING: Un port est un endroit au bord de la mer où les bateaux s\'arrêtent. L\'eau y est calme, ce qui les met à l\'abri.\nEXAMPLE: Le cargo a attendu la fin de la tempête dans le port.</string>
+
+    <!-- Cas « mot dans une phrase » : l'exemple démontre un sens figuré, sinon le modèle
+         donne le sens littéral en imitant l'exemple hors contexte. -->
+    <string name="prompt_exemple_phrase_enfant" translatable="false">\n\nVoici exactement à quoi ressemble une bonne réponse :\nSentence: "Pendant les vacances, Léa a dévoré tous ses livres."\nWord: "dévoré"\nMEANING: Ici, dévorer ne parle pas de manger. Léa a lu ses livres très vite, parce qu\'elle les aimait beaucoup.\nEXAMPLE: J\'ai dévoré ma bande dessinée en une seule soirée.</string>
+    <string name="prompt_exemple_phrase_adulte" translatable="false">\n\nVoici exactement à quoi ressemble une bonne réponse :\nSentence: "Pendant les vacances, Léa a dévoré tous ses livres."\nWord: "dévoré"\nMEANING: Ici, dévorer ne parle pas de manger. Léa a lu ses livres très vite, avec un vrai appétit pour eux.\nEXAMPLE: J\'ai dévoré ce roman en deux soirées.</string>
+
+    <!-- Règle de grammaire propre au français, rappelée en fin de prompt : le modèle
+         confond parfois « ta/ma/sa » et « ton/mon/son » devant un mot féminin qui
+         commence par une voyelle (élision), ex. « ta histoire » au lieu de « ton histoire ». -->
+    <!-- Deux règles seulement, celles qu'aucune analyse préalable ne peut résoudre :
+         l'élision de « ton/ta » et l'accord. La nature du mot, elle, est maintenant
+         établie par l'étape 1 plutôt que rappelée ici. -->
+    <string name="prompt_grammaire_fr" translatable="false">French grammar check — reread your MEANING and EXAMPLE lines and fix these two points:\n1. Before a feminine word starting with a vowel sound, use "ton/mon/son", never "ta/ma/sa" — say "ton histoire", "ton école", "ton amie".\n2. Make every article and adjective agree in gender and number with its noun.</string>
+
+    <!-- Exemples de l'étape 1 en français (voir prompt_exemple_* dans values/strings.xml). -->
+    <string name="prompt_exemple_sens" translatable="false">\n\nExemple :\nSentence: "Pendant les vacances, Léa a dévoré tous ses livres."\nWord: "dévoré"\nReply: lu très vite, avec passion</string>
+    <string name="prompt_exemple_nature" translatable="false">\n\nExemples :\nWord: "bénira"\nReply: verbe, futur de « bénir »\nWord: "sujet"\nReply: nom masculin\nWord: "périssables"\nReply: adjectif, pluriel de « périssable »</string>
+    <!-- Déblocage payant -->
+    <string name="achat_titre">Version complète</string>
+    <string name="essai_restant">Essai gratuit : %1$d explications sur %2$d restantes.</string>
+    <string name="essai_termine">Ton essai gratuit est terminé. Débloque ExplainMe pour expliquer autant de mots que tu veux : un seul paiement, pas d’abonnement.</string>
+    <string name="achat_debloquer">Débloquer ExplainMe</string>
+    <string name="achat_debloquer_prix">Débloquer ExplainMe — %1$s</string>
+    <string name="achat_debloque">Débloqué. Merci !</string>
+    <string name="achat_indisponible">L’achat n’est pas disponible pour le moment. Réessaie plus tard.</string>
+</resources>

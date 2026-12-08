@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Variante sombre. Sans elle, l'accueil suivait le thème système tandis que la feuille
+  d'explication restait claire : l'appli mélangeait les deux modes à l'écran.
+  Les couleurs de marque sont éclaircies pour rester lisibles sur fond sombre.
+-->
+<resources>
+    <color name="bleu">#5FA8FF</color>
+    <color name="bleu_clair">#7FD0FF</color>
+    <color name="bleu_sombre">#0B3E96</color>
+
+    <color name="texte">#E8EDF7</color>
+    <color name="texte_systeme">#98A4BC</color>
+    <color name="fond">#0D1526</color>
+    <color name="fond_carte">#16203A</color>
+
+    <color name="juste">#5FD3A0</color>
+    <color name="faux">#FF8A84</color>
+</resources>

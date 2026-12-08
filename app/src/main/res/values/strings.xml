@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Default language: English. Translations live in values-xx/. -->
+    <string name="app_name">ExplainMe</string>
+
+    <!-- Home -->
+    <string name="accueil_invite">Type a sentence</string>
+    <string name="accueil_bouton">Explain</string>
+    <string name="accueil_choisir_mot">Tap the word you want explained</string>
+    <string name="accueil_recents">My words</string>
+    <string name="accueil_reviser">Review my words</string>
+    <string name="accueil_reviser_bloque">Learn at least %1$d words to start reviewing (%2$d of %1$d).</string>
+    <string name="accueil_astuce">Tip: give the whole sentence, not just the word on its own. A word can have several meanings, and the sentence shows which one you need.\n\nIn your web browser, select the sentence, then choose “ExplainMe”.</string>
+    <string name="accueil_reglages">Settings</string>
+
+    <!-- Explanation sheet -->
+    <string name="je_cherche">Thinking…</string>
+    <string name="modele_chargement">Loading the model into memory… this can take a few seconds.</string>
+    <string name="sens_trouve">Here it means: %1$s…</string>
+    <string name="nature_trouvee">%1$s…</string>
+
+    <string name="exemple_titre">Example</string>
+    <string name="bouton_lire">Listen</string>
+    <string name="bouton_fermer">Close</string>
+    <string name="bouton_reessayer">Try again</string>
+    <string name="astuce_autre_mot">Not the right word? Tap here to type it.</string>
+    <string name="autre_mot_titre">Which word do you want explained?</string>
+    <string name="autre_mot_chercher">Explain</string>
+    <string name="annuler">Cancel</string>
+
+    <!-- Errors -->
+    <string name="erreur_mot_vide">Type a word first.</string>
+    <string name="erreur_modele_absent">The explanation model isn\'t installed yet.</string>
+    <string name="erreur_modele">Something went wrong. Please try again.</string>
+    <string name="erreur_lecture">Couldn\'t read aloud.</string>
+
+    <!-- Model download -->
+    <string name="modele_titre">Download the explanation model</string>
+    <string name="modele_message">ExplainMe works without internet: the model runs on your phone. One-time download of about %1$s — Wi‑Fi recommended.</string>
+    <string name="modele_telecharger">Download</string>
+    <string name="modele_importer">Import a model file (developer)</string>
+    <string name="modele_progression">Downloading… %1$d %%</string>
+    <string name="modele_preparation">Preparing the model…</string>
+    <string name="modele_pret">Model ready</string>
+    <string name="modele_echec">Download failed (%1$s)</string>
+    <string name="modele_supprimer">Delete the model</string>
+    <string name="modele_supprime">Model deleted</string>
+    <string name="modele_mobile_titre">You are not on Wi‑Fi</string>
+    <string name="modele_mobile_message">The download is about %1$s. On mobile data it can use a large part of your plan.</string>
+    <string name="modele_mobile_wifi">Wait for Wi‑Fi</string>
+    <string name="modele_mobile_quand_meme">Download anyway</string>
+    <string name="modele_attente_wifi">Waiting for Wi‑Fi… The download starts by itself when you are connected.</string>
+    <string name="modele_choisir_titre">Choose an explanation model</string>
+    <string name="modele_intro">ExplainMe works without internet: the model runs on your phone. One-time download — Wi‑Fi recommended. Your phone has about %1$d GB of RAM; ★ marks the best fit.</string>
+    <string name="modele_desc_gemma4">Recommended. 140+ languages, runs on most recent phones.</string>
+    <string name="modele_progression_detail">Downloading… %1$d %% (%2$s of %3$s)</string>
+    <string name="modele_arriere_plan">Continue in background</string>
+    <string name="modele_en_cours">Download in progress</string>
+    <string name="modele_actuel">Installed: %1$s</string>
+
+    <!-- Review quiz -->
+    <string name="quiz_titre">Review</string>
+    <string name="quiz_question">What does “%1$s” mean?</string>
+    <string name="quiz_bravo">Correct!</string>
+    <string name="quiz_rate">Not quite — the right answer is highlighted.</string>
+    <string name="quiz_suivant">Next</string>
+    <string name="quiz_terminer">Finish</string>
+    <string name="quiz_serie">Streak: %1$d</string>
+    <string name="quiz_pas_assez">Learn at least 3 words in this language to start reviewing.</string>
+    <string name="quiz_deja_a_jour">You are up to date — nothing is due yet. Let\'s review a few words anyway.</string>
+
+    <!-- End screen -->
+    <string name="fin_parfait">Flawless!</string>
+    <string name="fin_tres_bien">Great job!</string>
+    <string name="fin_bien">Well done!</string>
+    <string name="fin_encore">Keep going, you\'re getting there!</string>
+    <string name="fin_score">%1$d correct out of %2$d</string>
+    <string name="fin_serie">Current streak: %1$d</string>
+    <string name="fin_record">Your best: %1$d</string>
+    <string name="fin_record_battu">New record!</string>
+    <string name="quiz_rejouer">Play again</string>
+
+    <!-- Settings -->
+    <string name="reglages_titre">Settings</string>
+    <string name="reglages_langue">Language of explanations</string>
+    <string name="reglages_langue_systeme">Phone language (%1$s)</string>
+    <string name="reglages_langue_interface">Language of the app</string>
+    <string name="reglages_langue_interface_aide">Menus and buttons. Only the languages the app has been translated into.</string>
+    <string name="reglages_profil">Examples for</string>
+    <string name="reglages_profil_adulte">an adult</string>
+    <string name="reglages_profil_enfant">a child</string>
+    <string name="reglages_lecture_auto">Read explanations aloud automatically</string>
+    <string name="reglages_enregistrer">Save</string>
+    <string name="reglages_enregistre">Settings saved</string>
+    <string name="reglages_vider">Clear my words</string>
+    <string name="reglages_vide">Words cleared</string>
+
+    <string name="reglages_modele">Explanation model</string>
+    <string name="prompt_rappel_contexte" translatable="false">Explain the sense the word has in that sentence, not its most common sense.</string>
+
+    <!-- Étape 1 : faire dire au modèle le sens contextuel, seul, avant de l'expliquer.
+         Une tâche étroite réussit là où la tâche combinée échoue. -->
+    <string name="prompt_systeme_sens" translatable="false">You are given a sentence and one word from it. Reply with a short phrase that could replace that word in that sentence while keeping the same meaning.\n\nReply with the replacement phrase only — no explanation, no labels, no quotes, one line.%1$s</string>
+
+    <!-- Étape 1 quand le mot arrive SEUL : faire d'abord dire au modèle la nature du mot
+         et sa forme de base. Sans cela il doit deviner la grammaire en même temps qu'il
+         explique, et prenait « bénira » (futur de bénir) pour un prénom. -->
+    <string name="prompt_systeme_nature" translatable="false">You are given one word, with no sentence around it. Say what kind of word it is, and its base form when it is an inflected form.\n\nReply with one short line only — no explanation, no sentence, no quotes. Write it in %1$s.%2$s</string>
+    <string name="prompt_nature" translatable="false">Word: "%1$s"\nReply in %2$s with that one short line only.</string>
+    <string name="prompt_nature_connue" translatable="false">Grammatical analysis of this word: %1$s.\nExplain it accordingly — if it is an inflected form, explain what its base form means. Never treat it as a person\'s name.</string>
+
+    <!-- Exemples de l'étape 1, à rédiger dans chaque langue de Prefs.LANGUES : un exemple
+         dans une autre langue ferait basculer la réponse dans cette langue. -->
+    <string name="prompt_exemple_sens" translatable="false">\n\nExample:\nSentence: "On holiday, Lea devoured all her books."\nWord: "devoured"\nReply: read very fast, with passion</string>
+    <string name="prompt_exemple_nature" translatable="false">\n\nExamples:\nWord: "blessed"\nReply: verb, past tense of "to bless"\nWord: "subject"\nReply: noun\nWord: "perishable"\nReply: adjective</string>
+    <string name="prompt_sens" translatable="false">Sentence: "%2$s"\nWord: "%1$s"\nReply in %3$s with the replacement phrase only.</string>
+    <string name="prompt_sens_connu" translatable="false">In this sentence, "%1$s" carries this meaning: "%2$s".\nMEANING must explain "%2$s" in a child\'s words.\nEXAMPLE must be a sentence in which "%1$s" could be swapped for "%2$s" without changing anything. Check that swap before you answer. An EXAMPLE about the most common sense is wrong here.</string>
+    <string name="prompt_mot_phrase_court" translatable="false">Sentence: "%2$s"\nWord: "%1$s"</string>
+    <string name="reglages_apropos">About</string>
+    <string name="reglages_licence_gemma">Explanations are generated on your phone by Gemma, provided under the Gemma Terms of Use (ai.google.dev/gemma/terms). Nothing you type is sent to a server.</string>
+    <string name="version">version %1$s (%2$d)</string>
+
+    <!-- Debug -->
+    <string name="plantage_titre">Last crash</string>
+    <string name="plantage_copier">Copy</string>
+    <string name="plantage_effacer">Clear</string>
+    <string name="plantage_copie">Copied</string>
+    <string name="journal">Log</string>
+
+    <!-- Prompts: English on purpose (small models follow English instructions best);
+         the answer language is injected. Never shown to the user. -->
+    <string name="prompt_systeme" translatable="false">You explain one word to an 8-year-old child. Use only words a child of 8 already knows.\n\nReply with exactly two lines and nothing else. Never repeat the question.\nMEANING: two short sentences saying plainly what is meant.\nEXAMPLE: one NEW sentence of your own that uses the word — never copy the sentence you were given.\n\nNever write "is a term that means", "means", "refers to" or any talk about words themselves.\n\n%2$s\n\nBoth lines must be written entirely in %1$s — every single word. Only the two labels MEANING and EXAMPLE stay in English.%3$s</string>
+
+    <!-- Exemples de réponse, à traduire dans chaque langue de LANGUES_AVEC_EXEMPLE.
+         C'est l'exemple, bien plus que la consigne, qui fixe le registre du modèle :
+         d'où une version enfant et une version adulte. -->
+    <string name="prompt_exemple_enfant" translatable="false">\n\nHere is exactly how a good reply looks:\nMEANING: A harbour is a place by the sea where boats stop. The water there is calm, so the boats stay safe.\nEXAMPLE: At the beach, I saw a big red boat come into the harbour.</string>
+    <string name="prompt_exemple_adulte" translatable="false">\n\nHere is exactly how a good reply looks:\nMEANING: A harbour is a place by the sea where boats stop. The water there is calm, which keeps them sheltered.\nEXAMPLE: The cargo ship waited out the storm in the harbour.</string>
+
+    <!-- Exemples pour le cas « mot dans une phrase » : ils doivent démontrer un sens figuré,
+         sinon le modèle imite l'exemple hors contexte et donne le sens littéral. -->
+    <string name="prompt_exemple_phrase_enfant" translatable="false">\n\nHere is exactly how a good reply looks:\nSentence: "On holiday, Lea devoured all her books."\nWord: "devoured"\nMEANING: Here, devouring is not about eating. Lea read her books very fast, because she loved them so much.\nEXAMPLE: I devoured my comic book in one evening.</string>
+    <string name="prompt_exemple_phrase_adulte" translatable="false">\n\nHere is exactly how a good reply looks:\nSentence: "On holiday, Lea devoured all her books."\nWord: "devoured"\nMEANING: Here, devouring is not about eating. Lea read her books very fast, with real appetite for them.\nEXAMPLE: I devoured that novel in two evenings.</string>
+
+    <!-- Vide par défaut : ce rappel n'est utile qu'en français (élision ton/ta), voir la
+         version rédigée dans values-fr/strings.xml. -->
+    <string name="prompt_grammaire_fr" translatable="false"></string>
+    <string name="prompt_profil_enfant" translatable="false">Speak straight to the child. Very short sentences, a concrete picture, and things from a child\'s world: school, playing, family, animals, food.</string>
+    <string name="prompt_profil_adulte" translatable="false">Keep it just as simple, but take the example from an adult\'s world: work, home, shopping, news.</string>
+    <string name="prompt_langue" translatable="false">Answer in %1$s.</string>
+    <string name="prompt_mot" translatable="false">Word to explain: "%1$s"</string>
+    <string name="prompt_mot_phrase" translatable="false">Sentence: "%2$s"\nWord: "%1$s"\nThe sentence shows which sense is used. If the word is used in a figurative way here, explain THAT sense, not the everyday literal one.</string>
+    <!-- Paid unlock -->
+    <string name="achat_titre">Full version</string>
+    <string name="essai_restant">Free trial: %1$d of %2$d explanations left.</string>
+    <string name="essai_termine">Your free trial is over. Unlock ExplainMe to keep explaining as many words as you like — one payment, no subscription.</string>
+    <string name="achat_debloquer">Unlock ExplainMe</string>
+    <string name="achat_debloquer_prix">Unlock ExplainMe — %1$s</string>
+    <string name="achat_debloque">Unlocked. Thank you!</string>
+    <string name="achat_indisponible">Purchasing is not available right now. Please try again later.</string>
+</resources>
